@@ -14,6 +14,7 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 - [Author](#author)
+- [Acknowledgments](#acknowledgments)
 
 ## Overview
 
@@ -28,14 +29,14 @@ Users should be able to:
 
 ### Screenshot
 
-|                                     Desktop Design                                      |                                     Mobile Design                                     |
-| :-------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------: |
-| <img src="./src/assets/desktop-screenshot.png" width="100%" alt="Desktop Screenshot" /> | <img src="./src/assets/mobile-screenshot.png" width="100%" alt="Mobile Screenshot" /> |
+|                                        Desktop Design                                         |                                        Mobile Design                                        |
+| :-------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------: |
+| <img src="./docs/screenshots/desktop-screenshot.png" width="100%" alt="Desktop Screenshot" /> | <img src="./docs/screenshots/mobile-screenshot.png" width="100%" alt="Mobile Screenshot" /> |
 
 ### Links
 
-- [Solution URL Here](https://github.com/mustafa-abu-eisha/ip-address-tracker-ts)
-- [Live Site URL Here](https://ip-address-tracker-ts-live.pages.dev/)
+- [GitHub Repository](https://github.com/mustafa-abu-eisha/ip-address-tracker-ts)
+- [Live Demo](https://ip-address-tracker-ts-live.pages.dev/)
 
 ## My process
 
