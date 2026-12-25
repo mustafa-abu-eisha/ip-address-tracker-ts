@@ -44,10 +44,10 @@ Users should be able to:
 
 - Semantic HTML5 markup
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
+- [React](https://react.dev/) - JS library
 - [TypeScript](https://www.typescriptlang.org/) - For static type checking and robust code architecture
 - [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework for styling
-- [Vite](https://vitejs.dev/) - Frontend build tool
+- [Vite](https://vite.dev/) - Frontend build tool
 - [Leaflet](https://leafletjs.com/) & [React Leaflet](https://react-leaflet.js.org/) - Interactive mobile-friendly maps
 - [IP Geolocation API by IPify](https://geo.ipify.org/) - Real-time IP and domain geolocation data
 - [Cloudflare Pages](https://pages.cloudflare.com/) - Hosting and continuous deployment
